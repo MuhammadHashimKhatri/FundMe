@@ -1,5 +1,3 @@
-# FundMe
-
 # FundMe Smart Contract
 
 ## 1. Project Overview
